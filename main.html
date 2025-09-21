@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Table</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Press Start 2P', cursive;
+      background: url('https://i.pinimg.com/736x/19/48/30/1948304a6956049bdf2ecbee6c17a9c5.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+    .container {
+      padding: 20px;
+      backdrop-filter: blur(6px);
+      background: rgba(255, 189, 189, 0.6);
+      margin: 155px auto;
+      width: 80%;
+      max-height: 500px;
+      overflow-y: auto;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(255, 189, 189, 0.6);
+    }
+    .container::-webkit-scrollbar {
+      width: 8px;
+    }
+    .container::-webkit-scrollbar-thumb {
+      background-color: rgba(253, 116, 116, 0.7);
+      border-radius: 10px;
+    }
+    .container::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    input[type="text"] {
+      width: 97%;
+      padding: 10px;
+      margin-bottom: 20px;
+      font-size: 12px;
+      border-radius: 8px;
+      border: 1px solid #fcf1f1;
+      font-family: 'Press Start 2P', cursive;
+      box-shadow: 0 4px 20px rgba(253, 116, 116, 0.7);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10px;
+    }
+    th, td {
+      padding: 12px;
+      border: 1px solid #999;
+      text-align: center;
+      background: white;
+      font-family: 'Press Start 2P', cursive;
+    }
+    th {
+      background: rgba(253, 116, 116, 0.6);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 8;
+    }
+    td {
+      cursor: pointer;
+    }
+    td:hover {
+      background: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <input type="text" id="searchBar" placeholder="Search for names...">
+
+  <table id="dataTable">
+    <thead>
+      <tr>
+        <th>Badge Holders</th>
+        <th>Kdram</th>
+        <th>Day</th>
+        <th>Hell</th>
+        <th>Remi</th>
+        <th>Kiel</th>
+      </tr>
+    </thead>
+    <tbody>
+  <tr><td>RoyaleAshe</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Devilishfellcw</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Itscherryroyale</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Superiorchloe</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Shrekyou21</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ilacxnova</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Seizari</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Moshipitchy</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Royale Evielyn</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Quiixell</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Senzie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Bongo</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Dxstarlight_</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Auvanilla</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Lil_MamaPLayz</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ibibbishiboula</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Shion</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Maislie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>CrystxlCorgi</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Jellyflavor99</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>PokeTrainerJuju</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Noyah</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Callmehtrex</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>CyberKiki</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>CookieSwirlC</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Darlinq_kenny</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Sienna</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Solar_Eclipser</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Nab</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Noa</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>GazingGen</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Nad</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Mafalda3p0</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ushiesu</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>WirySofie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>QueenChroma</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Coffv</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Aly1263</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>PurplePotatOwO</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>DearBea</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Lapz</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Hiury</td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>ArtsyChanel</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>StarlaBlitzBloom</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>xBvnnyBoo</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Sal</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Abbie's Outlet</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Taoino_YT</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Suzy Builds</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>TauriWho</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>MissAlicePlay</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>NotLukash</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>LangGames</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>SrWitherHD</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>DeviBuns</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Stixxntricks</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>iiFer_plays</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>AshleyBunni</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>BeaPlays & Dollie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>CallMehHalley</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Calinpj04</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Reddie The Teddie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ixchoco_</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Vioncii</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Jammo</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Harht</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>D5no</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Cristal_fl0urite</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>MlpandWinxFairyPony</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>EvilArtist</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Xetrii</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Vex_SV</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Twinyard</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>RoyaleStarxy</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>ItsSiena</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Sheena_Sv</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Jennisimmer</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>ZaiLetsPlay</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Keisyo</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>ItsLimey</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>K0maki</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Oracle_Moonlight</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ytshaylo</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Missrossie</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>KrystinPlays</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Kittzilla</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>ImaGamerGirl</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>MeganPlays</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Ice7</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>GamingMermaid</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>OceanOrbs</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Missmudmaam</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Launcelotdev92</td><td></td><td></td><td></td><td></td><td></td></tr>
+  <tr><td>Callmehbob</td><td></td><td></td><td></td><td></td><td></td></tr>
+      </tbody>
+
+  </table>
+</div>
+
+<script>
+  const table = document.getElementById('dataTable');
+
+  // Load saved selections
+  const saved = JSON.parse(localStorage.getItem('selectedCells')) || [];
+
+  for (const coord of saved) {
+    const row = table.rows[coord.row];
+    if (row) {
+      const cell = row.cells[coord.cell];
+      if (cell) {
+        cell.style.backgroundColor = 'lightgreen';
+      }
+    }
+  }
+
+  updateColumnProgress(); // Show progress on load
+
+  // Save current selections
+  function saveSelections() {
+    const selected = [];
+    for (let i = 1; i < table.rows.length; i++) { // Skip header
+      const row = table.rows[i];
+      for (let j = 1; j < row.cells.length; j++) { // Skip name column
+        const cell = row.cells[j];
+        if (cell.style.backgroundColor === 'lightgreen') {
+          selected.push({ row: i, cell: j });
+        }
+      }
+    }
+    localStorage.setItem('selectedCells', JSON.stringify(selected));
+    updateColumnProgress(); // Update counts
+  }
+
+  // Update progress counts in headers
+  function updateColumnProgress() {
+    const totalRows = table.rows.length - 1; // Skip header
+    const headers = table.rows[0].cells;
+
+    for (let col = 1; col < headers.length; col++) {
+      let checked = 0;
+      for (let row = 1; row < table.rows.length; row++) {
+        const cell = table.rows[row].cells[col];
+        if (cell.style.backgroundColor === 'lightgreen') {
+          checked++;
+        }
+      }
+
+      // Get the original column name (without any previous count)
+      const baseName = headers[col].textContent.split(' ')[0];
+      headers[col].textContent = `${baseName} (${checked}/${totalRows})`;
+    }
+  }
+
+  // Toggle selection on click
+  table.addEventListener('click', function(e) {
+    if (e.target.tagName === 'TD') {
+      const cell = e.target;
+      const row = cell.parentElement;
+      const index = Array.prototype.indexOf.call(row.children, cell);
+
+      if (index > 0) { // Skip name column
+        cell.style.backgroundColor =
+          cell.style.backgroundColor === 'lightgreen' ? 'white' : 'lightgreen';
+        saveSelections();
+      }
+    }
+  });
+
+  // Filter table rows by name
+  document.getElementById('searchBar').addEventListener('keyup', function() {
+    const filter = this.value.toUpperCase();
+    const rows = table.querySelector('tbody').querySelectorAll('tr');
+    rows.forEach(row => {
+      const nameCell = row.querySelector('td');
+      if (nameCell) {
+        const textValue = nameCell.textContent || nameCell.innerText;
+        row.style.display = textValue.toUpperCase().includes(filter) ? '' : 'none';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
